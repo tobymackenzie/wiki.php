@@ -285,7 +285,7 @@ class Wiki{
 			}
 		}
 		if($sort){
-			if(is_integer($sort)){
+			if(is_int($sort)){
 				$sortStr = '';
 				if($sort & Wiki::SORT_DESC){
 					$sortStr .= ' -r';
